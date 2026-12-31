@@ -21,6 +21,13 @@ Admins additionally can:
 - Add shopping categories with item limits per user or per family and per week, month, or year.
 
 
+## Store time zone
+
+Set `FREESTORE_TIMEZONE` to the store's time zone before starting the
+application, for example `America/Los_Angeles`. Check-in and check-out times
+are converted between this zone and UTC. The default is `US/Eastern`
+for existing deployments.
+
 ## Upgrading the Database
 SQLAlchemy is used throughout the server-side python code, and the database is created and updated through [alembic](https://alembic.sqlalchemy.org/).
 Running the alembic commands on a database should give you all the tables and fields you need.
