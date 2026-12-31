@@ -1,10 +1,11 @@
+import os
 import pytz, datetime
 from fuzzywuzzy import fuzz
 
 datetime_fmt = "%m/%d/%Y %H:%M"
 date_fmt = "%m/%d/%Y"
 utc_tz = pytz.utc
-local_tz = pytz.timezone('US/Eastern')
+local_tz = pytz.timezone(os.environ.get('FREESTORE_TIMEZONE', 'US/Eastern'))
 
 
 def formatted_str_date(my_date):
